@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">  
+  <link rel="stylesheet" href="./css/index.css">
+  <title>Analisador de Textos</title>
+</head>
+<body>
+  <section class="container">
+
+    <header id="header">
+      <span class="logo">
+        <img src="./assets/icons/icon-logo.svg" id="logo" alt="Logo">
+        <span>Character Counter</span>
+      </span>
+
+      <button id="btn-toggle" class="btn-toggle">
+        <img src="./assets/icons/icon-sun.svg" alt="Sol">
+      </button>
+    </header>
+
+     <main>
+        <section class="text-input-section">
+          <hgroup>
+            <h1>Analyze your text</h1>
+            <h2>in real-time.</h2>
+          </hgroup>
+
+          <textarea id="input" class="input" placeholder="Start typing here...(or paste your text)"></textarea>
+        
+          <section>
+            <div>
+              <div class="flex">
+                <input type="checkbox" id="exclude-spaces">
+                <label for="exclude-spaces" class="input-style"></label>
+                <p>Exclude Spaces</p>
+              </div>
+            </div>
+
+            <span id="reading-time">Approx. reading time: 0 minute</span>
+          </section>
+        </section>
+
+        <section class="output-section">
+          <div class="counter-div purple">
+            <article>
+              <div id="characters-div">00</div>
+              <span>Total Characters</span>
+            </article>
+            
+            <img src="./assets/images/purple-flag.png" alt="">
+          </div>
+          <div class="counter-div yellow">
+            <article>
+              <div id="words-div">00</div>
+              <span>Word Count</span>
+            </article>
+            
+            <img src="./assets/images/yellow-flag.png" alt="">
+          </div>
+          <div class="counter-div red">
+            <article>
+              <div id="sentences-div">00</div>
+              <span>Sentence Count</span>
+            </article>
+            
+            <img src="./assets/images/red-flag.png" alt="">
+          </div>
+        </section>
+
+        <section class="density-section">
+          <h2>Letter Density</h2>
+          <section>
+            <table>
+              <tbody class="date-density"></tbody>
+            </table>
+          </section>
+        </section>
+     </main>
+
+  </section>
+
+  <script src="./scripts/toggle.js"></script>
+  <script src="./scripts/index.js" type="module"></script>
+  <script src="./scripts/wordsPerMinute.js" type="module"></script>
+  <script src="./scripts/density.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+:root {
+  /* Background-Color */
+  --bg-main: #12121a;
+  --bg-counter-1:#d3a1fa;
+  --bg-counter-2:#ff9f00;
+  --bg-counter-3:#ff8159;
+  --bg-input:#2a2a36;
+
+  /* Colors */
+  --font-color-main: #f3f2f8;
+  --font-color-input: #acadb7;
+  --font-color-counter: #090e13;
+
+  /* Font-size */
+  --fs-title: 1.8rem;
+  --fs-subtitle: 1.6rem;
+  --fs-logo: 1.5rem;
+  --fs-counter: 2rem;
+
+  /* Font Family */
+  --ff-main: "Inter", sans-serif;
+}
+
+:root.dark{
+  --bg-main: #ededed;
+  --bg-input: #989898;
+
+  --font-color-main: #090e13;
+  --font-color-input: #090e13;
+  --font-color-counter: #f3f2f8;
+}
